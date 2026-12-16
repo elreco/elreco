@@ -6,6 +6,16 @@
 - 👯 I’m currently working as a lead front end developer at Lemonway
 - ⚡ Fun fact: I love to play racquet sports
 
+### [OpenDive](https://github.com/elreco/opendive) · Control your desktop by voice or text
+
+“Check my orders, skip the cancelled ones and draft an expense report.” [Watch the 28-second illustrated demo](https://elreco.github.io/opendive/demo/orders/).
+
+[![OpenDive demo showing delivered orders moving into an expense sheet and an email draft](https://raw.githubusercontent.com/elreco/opendive/main/docs/demo/opendive.gif)](https://github.com/elreco/opendive)
+
+OpenDive is a free, open-source desktop assistant for Windows, macOS and Linux. Try `open downloads` without an account or API key. For screen-aware tasks, use a local model or connect a cloud provider. Provider fees may apply.
+
+[View the project on GitHub](https://github.com/elreco/opendive) · [Download OpenDive](https://elreco.github.io/opendive/download/) · [En français](https://elreco.github.io/opendive/fr/)
+
 ### Connect with me:
 
 [<img align="left" alt="elreco.fr" width="22px" src="https://raw.githubusercontent.com/iconic/open-iconic/master/svg/globe.svg" />][website]
