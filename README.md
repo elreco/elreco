@@ -16,6 +16,16 @@ OpenDive is a free, open-source desktop assistant for Windows, macOS and Linux. 
 
 [View the project on GitHub](https://github.com/elreco/opendive) · [Download OpenDive](https://elreco.github.io/opendive/download/) · [En français](https://elreco.github.io/opendive/fr/)
 
+### [OpenCarMods](https://github.com/elreco/opencarmods) · Try car mods on your own photos
+
+<a href="https://github.com/elreco/opencarmods"><img width="48%" src="https://raw.githubusercontent.com/elreco/opencarmods/main/docs/demo/three-quarter-before.jpg" alt="BMW M4 in Aventurin Red with black wheels"> <img width="48%" src="https://raw.githubusercontent.com/elreco/opencarmods/main/docs/demo/three-quarter-after.jpg" alt="The same BMW M4 in satin teal with bronze wheels"></a>
+
+[Watch the demo and see all three angles](https://github.com/elreco/opencarmods) · [Try the slider without a key](https://opencarmods.fly.dev/?demo=m4)
+
+Free and open source under Apache 2.0. Your AI provider may charge for new renders.
+
+<sub>BMW photo by Damian B Oh, adapted for the demo · [Credits and CC BY-SA 4.0](https://github.com/elreco/opencarmods/blob/main/docs/assets.md#bmw-m4-competition)</sub>
+
 ### Connect with me:
 
 [<img align="left" alt="elreco.fr" width="22px" src="https://raw.githubusercontent.com/iconic/open-iconic/master/svg/globe.svg" />][website]
